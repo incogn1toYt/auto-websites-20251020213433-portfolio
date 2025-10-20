@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - incogn1toYt</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+            text-align: center;
+        }
+        .container { 
+            max-width: 1200px; 
+            margin: 0 auto; 
+            padding: 4rem 2rem;
+        }
+        h1 { 
+            font-size: 3.5rem; 
+            margin-bottom: 1rem;
+            animation: fadeIn 2s;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .project {
+            background: rgba(255,255,255,0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            transition: transform 0.3s ease;
+        }
+        .project:hover {
+            transform: translateY(-10px);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Portfolio incogn1toYt</h1>
+        <p>Automatycznie wygenerowane w PowerShell | Windows 11</p>
+        
+        <div class="projects">
+            <div class="project">
+                <h3>⭐ Super Skrypt</h3>
+                <p>Automatyzacja tworzenia stron</p>
+            </div>
+            <div class="project">
+                <h3>💫 GitHub Pages</h3>
+                <p>Hosting automatyczny</p>
+            </div>
+            <div class="project">
+                <h3>🎯 Windows 11</h3>
+                <p>PowerShell automation</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
